@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Asociación Comunidad Viva</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      line-height: 1.6;
+      background: #f7f9fb;
+      color: #333;
+    }
+
+    header {
+      background: #2c6e49;
+      color: white;
+      padding: 30px 20px;
+      text-align: center;
+    }
+
+    nav {
+      background: #1f4d36;
+      text-align: center;
+      padding: 10px;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      margin: 0 15px;
+      font-weight: bold;
+    }
+
+    section {
+      max-width: 1000px;
+      margin: auto;
+      padding: 40px 20px;
+      background: white;
+      margin-top: 20px;
+      border-radius: 10px;
+    }
+
+    h2 {
+      color: #2c6e49;
+    }
+
+    .boton {
+      display: inline-block;
+      background: #2c6e49;
+      color: white;
+      padding: 12px 20px;
+      text-decoration: none;
+      border-radius: 8px;
+      margin-top: 15px;
+    }
+
+    footer {
+      text-align: center;
+      background: #1f1f1f;
+      color: white;
+      padding: 20px;
+      margin-top: 30px;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Asociación Comunidad Viva</h1>
+    <p>Trabajando por el bienestar social, la inclusión y la participación ciudadana</p>
+  </header>
+
+  <nav>
+    <a href="#inicio">Inicio</a>
+    <a href="#nosotros">Nosotros</a>
+    <a href="#proyectos">Proyectos</a>
+    <a href="#colabora">Colabora</a>
+    <a href="#contacto">Contacto</a>
+  </nav>
+
+  <section id="inicio">
+    <h2>Bienvenidos</h2>
+    <p>
+      Somos una asociación sin ánimo de lucro dedicada a promover actividades sociales,
+      culturales y solidarias para mejorar la vida de nuestra comunidad.
+    </p>
+    <a href="#colabora" class="boton">Hazte socio</a>
+  </section>
+
+  <section id="nosotros">
+    <h2>Sobre nosotros</h2>
+    <p>
+      Nuestra asociación nació con el objetivo de apoyar a personas y familias
+      mediante proyectos de acompañamiento, formación y participación comunitaria.
+    </p>
+  </section>
+
+  <section id="proyectos">
+    <h2>Proyectos y actividades</h2>
+    <ul>
+      <li>Talleres formativos para jóvenes y adultos</li>
+      <li>Actividades culturales y comunitarias</li>
+      <li>Programas de apoyo social</li>
+      <li>Voluntariado y campañas solidarias</li>
+    </ul>
+  </section>
+
+  <section id="colabora">
+    <h2>Cómo colaborar</h2>
+    <p>
+      Puedes colaborar haciéndote socio, participando como voluntario o apoyando
+      nuestras iniciativas con una donación.
+    </p>
+    <a href="mailto:info@asociacion.org" class="boton">Quiero colaborar</a>
+  </section>
+
+  <section id="contacto">
+    <h2>Contacto</h2>
+    <p><strong>Email:</strong> info@asociacion.org</p>
+    <p><strong>Teléfono:</strong> 600 000 000</p>
+    <p><strong>Dirección:</strong> Calle Ejemplo 123, Madrid</p>
+  </section>
+
+  <footer>
+    <p>&copy; 2026 Asociación Comunidad Viva - Todos los derechos reservados</p>
+  </footer>
+
+</body>
+</html>
